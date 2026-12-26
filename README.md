@@ -1,5 +1,6 @@
-Don't force an idiot to learn economics. If you push me too hard, I'll... I'll just study really hard. 力不足で本当にどうしようもないのです。
+Don't force an idiot to learn economics.
 
+- 笔者在南开大学经济学院国际经济与贸易系学习时的一些笔记. 随缘复习
 - 只是为了复习, 顺手存放在这里. 目前还没有时间做太好的 *面向一般读者* 的内容改进.
 - 一些示意图采用了 svg 来绘制 (如 *中级宏观经济学* 中的诸多示意图), 在 github 仓库的 files preview 里无法正常显示.
 - 由于我的 markdown 写作基本是能用就行, 没有很严格 (还是说, 其实是 github 的 preview 渲染对写法要求太严格?), 所以在仓库的 files preview 里很多公式也无法正常渲染.
